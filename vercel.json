@@ -1,5 +1,29 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "stojanpetkovic.com"
+        }
+      ],
+      "destination": "https://webtano.com/",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.stojanpetkovic.com"
+        }
+      ],
+      "destination": "https://webtano.com/",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

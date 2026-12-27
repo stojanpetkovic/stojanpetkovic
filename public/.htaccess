@@ -1,0 +1,5 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_HOST} ^(www\.)?stojanpetkovic\.com$ [NC]
+  RewriteRule ^ https://webtano.com/ [R=301,L]
+</IfModule>
