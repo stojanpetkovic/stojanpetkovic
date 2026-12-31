@@ -86,6 +86,7 @@ COPY package.json pnpm-lock.yaml ./
 RUN corepack install && pnpm install --prod --frozen-lockfile
 
 COPY --from=build /app/dist ./dist
+COPY scripts/server.mjs ./scripts/server.mjs
 
 ENV NODE_ENV=production \
     HOST=0.0.0.0 \
