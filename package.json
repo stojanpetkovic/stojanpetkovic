@@ -34,7 +34,7 @@
     "build:cloudflare": "DEPLOY_TARGET=cloudflare astro build",
     "verify": "node scripts/verify-build.mjs",
     "preview": "astro preview",
-    "start": "node ./dist/server/entry.mjs",
+    "start": "node ./scripts/server.mjs",
     "check": "astro check",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
